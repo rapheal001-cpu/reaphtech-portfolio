@@ -166,6 +166,28 @@ const data = {
       sourceUrl: 'https://github.com/rapheal001-cpu/skillstream.git',
     },
     {
+      title: 'Naija-Bay',
+      image: asset('naijabay-home.png'),
+      repoVisibility: 'Public',
+      description:
+        'A Nigerian online marketplace inspired by Jiji and Temu. Sellers list products, while buyers browse, filter, favorite, chat, checkout, and track orders. Built with a Django REST Framework backend and a React + Vite frontend, with a mobile Expo scaffold for core flows.',
+      tags: [
+        'React',
+        'Vite',
+        'Tailwind CSS',
+        'Redux Toolkit',
+        'TanStack Query',
+        'Python',
+        'Django',
+        'Django REST Framework',
+        'PostgreSQL',
+        'WebSockets',
+        'Paystack',
+        'Expo',
+      ],
+      sourceUrl: 'https://github.com/rapheal001-cpu/naijabay',
+    },
+    {
       title: 'Understand Tools',
       image: asset('understand-tools.svg'),
       repoVisibility: 'Public',
