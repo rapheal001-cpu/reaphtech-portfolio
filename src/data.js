@@ -10,7 +10,7 @@ const data = {
   name: 'Rapheal Kukoyi',
   initials: 'RK',
   // Drop a replacement photo into public/ and update this path if needed.
-  profileImage: asset('rapheal.jpeg'),
+  profileImage: asset('rapheal-hero.jpg'),
   role: 'Full-Stack Developer',
   location: 'Lagos, Nigeria',
   email: 'kkukoyirapheal@gmail.com',
@@ -295,6 +295,7 @@ const data = {
     whatsapp: '+2349162271251',
     telegram: '+234 91 6227 1251',
     button: 'Send me an email',
+    image: asset('rapheal-contact.jpg'),
     url: 'https://github.com/rapheal001-cpu',
   },
 
