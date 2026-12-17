@@ -162,12 +162,14 @@ const data = {
         'Redis',
         'Stripe',
       ],
-      liveUrl: 'https://skillstream-rxhe.onrender.com',
+      liveUrl: 'https://skillstream-web.onrender.com',
       sourceUrl: 'https://github.com/rapheal001-cpu/skillstream.git',
     },
     {
       title: 'Naija-Bay',
-      image: asset('naijabay-home.png'),
+      // Add a screenshot later: put the image in public/ and set
+      // image: asset('naijabay-home.png')
+      image: null,
       repoVisibility: 'Public',
       description:
         'A Nigerian online marketplace inspired by Jiji and Temu. Sellers list products, while buyers browse, filter, favorite, chat, checkout, and track orders. Built with a Django REST Framework backend and a React + Vite frontend, with a mobile Expo scaffold for core flows.',
@@ -295,7 +297,6 @@ const data = {
     whatsapp: '+2349162271251',
     telegram: '+234 91 6227 1251',
     button: 'Send me an email',
-    image: asset('rapheal-contact.jpg'),
     url: 'https://github.com/rapheal001-cpu',
   },
 

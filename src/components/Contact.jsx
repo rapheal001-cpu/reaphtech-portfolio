@@ -98,44 +98,33 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="space-y-8">
-          <div className="divide-y divide-border border-y border-border">
-            <ContactRow icon={UserIcon} label="Name" value={contact.name} />
-            <ContactRow icon={MapPinIcon} label="Address" value={contact.address} />
-            <ContactRow
-              icon={PhoneIcon}
-              label="Call"
-              value={contact.phone}
-              href={`tel:+${digits(contact.phone)}`}
-            />
-            <ContactRow
-              icon={MailIcon}
-              label="Email"
-              value={email}
-              href={`mailto:${email}`}
-            />
-            <ContactRow
-              icon={MessageIcon}
-              label="WhatsApp"
-              value={contact.whatsapp}
-              href={`https://wa.me/${digits(contact.whatsapp)}`}
-            />
-            <ContactRow
-              icon={SendIcon}
-              label="Telegram"
-              value={contact.telegram}
-              href={`https://t.me/+${digits(contact.telegram)}`}
-            />
-          </div>
-
-          <div className="relative mx-auto w-full max-w-sm">
-            <div className="absolute -inset-3 rounded-[2rem] bg-accent-soft" />
-            <img
-              src={contact.image}
-              alt={contact.name}
-              className="relative aspect-[4/5] w-full rounded-[1.75rem] object-cover object-top shadow-xl ring-1 ring-border"
-            />
-          </div>
+        <div className="divide-y divide-border border-y border-border">
+          <ContactRow icon={UserIcon} label="Name" value={contact.name} />
+          <ContactRow icon={MapPinIcon} label="Address" value={contact.address} />
+          <ContactRow
+            icon={PhoneIcon}
+            label="Call"
+            value={contact.phone}
+            href={`tel:+${digits(contact.phone)}`}
+          />
+          <ContactRow
+            icon={MailIcon}
+            label="Email"
+            value={email}
+            href={`mailto:${email}`}
+          />
+          <ContactRow
+            icon={MessageIcon}
+            label="WhatsApp"
+            value={contact.whatsapp}
+            href={`https://wa.me/${digits(contact.whatsapp)}`}
+          />
+          <ContactRow
+            icon={SendIcon}
+            label="Telegram"
+            value={contact.telegram}
+            href={`https://t.me/+${digits(contact.telegram)}`}
+          />
         </div>
       </div>
     </Section>
