@@ -204,20 +204,21 @@ const data = {
     },
     {
       title: 'Understand Tools',
-      image: asset('understand-tools.svg'),
+      image: asset('tool.svg'),
       repoVisibility: 'Public',
       description:
-        'A public documentation library for the tools I use every day. It explains Docker, MCP for AI, and the packages that matter for web development, security and scaling — what each one does, why it is needed, and where to read the official docs.',
+        'A public developer toolkit in one TOOLS.md guide: the packages my projects actually use — verified against my own repositories, with what each does and why it earns its place — plus how to install and configure MCP servers for AI-assisted coding on Windows.',
       tags: [
         'Documentation',
-        'Docker',
         'MCP',
         'Markdown',
         'Developer Tools',
+        'AI Tooling',
         'Web Security',
         'Scaling',
+        'OpenCode',
       ],
-      sourceUrl: 'https://github.com/rapheal001-cpu/understand-tools',
+      sourceUrl: 'https://github.com/rapheal001-cpu/tools',
     },
   ],
 
