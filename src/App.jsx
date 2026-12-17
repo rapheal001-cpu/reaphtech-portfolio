@@ -4,6 +4,7 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
+import ProfileModal from './components/ProfileModal'
 import Projects from './components/Projects'
 import Writing from './components/Writing'
 
@@ -20,6 +21,8 @@ export default function App() {
       </a>
 
       <Header />
+
+      <ProfileModal />
 
       <main id="main" className="mx-auto w-full max-w-6xl px-5 pb-6 sm:px-8">
         <Hero />

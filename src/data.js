@@ -16,6 +16,19 @@ const data = {
   email: 'kkukoyirapheal@gmail.com',
   availability: 'Open to learning, collaboration, and opportunities',
 
+  // ---- First-visit welcome modal ------------------------------
+  // Shown once per browser, on the first visit.
+  profileModal: {
+    eyebrow: 'Welcome',
+    title: 'A little about me',
+    details: [
+      { label: 'Name', value: 'Kukoyi Rapheal' },
+      { label: 'Years of Experience', value: '5 years' },
+      { label: 'Study', value: 'Computer Science' },
+      { label: 'Skill', value: 'Software Engineer' },
+    ],
+  },
+
   // ---- Top navigation -----------------------------------------
   nav: [
     { label: 'About', id: 'about' },
