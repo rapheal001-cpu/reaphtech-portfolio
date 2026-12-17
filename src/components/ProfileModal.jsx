@@ -5,19 +5,15 @@ const STORAGE_KEY = 'reaphtech-profile-modal-seen'
 
 /** First-visit welcome modal with a short profile summary. */
 export default function ProfileModal() {
-  const [open, setOpen] = useState(false)
-  const { profileModal } = data
-
   // Show only once per browser. If storage is unavailable, show it every visit.
-  useEffect(() => {
-    let seen = false
+  const [open, setOpen] = useState(() => {
     try {
-      seen = Boolean(localStorage.getItem(STORAGE_KEY))
+      return !localStorage.getItem(STORAGE_KEY)
     } catch {
-      seen = false
+      return true
     }
-    setOpen(!seen)
-  }, [])
+  })
+  const { profileModal } = data
 
   const close = () => {
     setOpen(false)
